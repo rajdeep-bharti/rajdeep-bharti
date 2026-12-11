@@ -37,7 +37,7 @@ Through my M.Sc. studies I have academic exposure to statistics, machine learnin
 
 - Email: rajdeepbharti0010@gmail.com
 - GitHub: https://github.com/rajdeep-bharti
-- LinkedIn: https://www.linkedin.com/in/rajdeep-bharti-05b9a5251/
+- LinkedIn: https://www.linkedin.com/in/rajdeep-bharti/
 
 ---
 
